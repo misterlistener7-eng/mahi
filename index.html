@@ -82,10 +82,10 @@ const rr=a=>a[0]+Math.random()*(a[1]-a[0]),cl=(v,a,b)=>Math.max(a,Math.min(b,v))
 /* Car catalogue: speed km/h, accel m/s², handling, braking m/s², durability multiplier */
 const CARS=[
 {n:'Street Viper',ty:'sport',max:200,acc:13,hnd:1,brk:22,dur:1,price:0,col:'#e11d2e'},
-{n:'Thunder GT',ty:'muscle',max:230,acc:15,hnd:.9,brk:20,dur:1.3,price:9000,col:'#f08a1c'},
-{n:'Bruiser X',ty:'SUV',max:215,acc:12,hnd:.85,brk:23,dur:2,price:14000,col:'#3b82f6'},
-{n:'Apex RS',ty:'sport',max:265,acc:19,hnd:1.2,brk:26,dur:1.1,price:30000,col:'#22c55e'},
-{n:'Phantom Hyper',ty:'hyper',max:310,acc:25,hnd:1.3,brk:30,dur:1.2,price:70000,col:'#a855f7'}];
+{n:'Thunder GT',ty:'muscle',max:230,acc:15,hnd:.9,brk:20,dur:1.3,price:0,col:'#f08a1c'},
+{n:'Bruiser X',ty:'SUV',max:215,acc:12,hnd:.85,brk:23,dur:2,price:0,col:'#3b82f6'},
+{n:'Apex RS',ty:'sport',max:265,acc:19,hnd:1.2,brk:26,dur:1.1,price:0,col:'#22c55e'},
+{n:'Phantom Hyper',ty:'hyper',max:310,acc:25,hnd:1.3,brk:30,dur:1.2,price:0,col:'#a855f7'}];
 let SV;try{SV=JSON.parse(localStorage.getItem('hp1'))}catch(e){}
 SV=SV||{cash:500,own:[0],sel:0,up:{},hp:{},tier:0,earned:0,best:0,runs:0,msel:-1,esc:0,set:{vol:.7,sfx:1,radio:1,tod:'auto'}};
 const save=()=>{try{localStorage.setItem('hp1',JSON.stringify(SV))}catch(e){}};
